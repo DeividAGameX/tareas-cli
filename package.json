@@ -1,0 +1,17 @@
+{
+    "name": "investigacion-cli",
+    "version": "0.1.0",
+    "description": "Cliente para crear un template de tarea para investigación.",
+    "type": "module",
+    "bin": {
+        "tarea": "./bin/tarea.js"
+    },
+    "dependencies": {
+        "boxen": "^8.0.1",
+        "chalk": "^5.6.2",
+        "ora": "^9.3.0",
+        "prompts": "^2.4.2"
+    },
+    "author": "DeividAGameX",
+    "license": "ISC"
+}
